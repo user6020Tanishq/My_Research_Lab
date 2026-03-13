@@ -1,0 +1,16 @@
+research_task:
+  description: >
+    Analyze the current state of {topic} in 2026. 
+    List at least 5 significant advancements.
+  expected_output: >
+    A bulleted list of 5 key research findings.
+  agent: researcher
+
+report_task:
+  description: >
+    Take the research findings and write a professional report.
+    Use your FileWriteTool to save this report as 'final_research_2026.md' 
+    in the current directory.
+  expected_output: >
+    A message confirming the file 'final_research_2026.md' has been saved.
+  agent: reporter
